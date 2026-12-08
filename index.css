@@ -179,6 +179,22 @@ header p {
     background: #e8eaff;
 }
 
+.forecast-container div {
+    background: linear-gradient(135deg,
+            #667eea, #764ba2);
+    padding: 6px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.forecast-container div span {
+    font-weight: bold;
+    padding-bottom: 4px;
+    display: block;
+    color: white;
+}
+
 /* تنسيق الهاتف */
 @media (max-width: 600px) {
     body {
