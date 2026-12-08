@@ -52,10 +52,20 @@ async function geth(latitude, longitude, name) {
         cityInput.value = "";
         forecastContainer.textContent = "";
         for (let i = 0; i < H.daily.time.length; i++) {
+            let date = new Date(H.daily.time[i]);
+            const span = document.createElement("span");
+            const Big = document.createElement("span");
+            const small = document.createElement("span");
             const div = document.createElement("div");
-            div.textContent = `${H.daily.time[i]} أعلى ${H.daily.temperature_2m_max[i]} أقل ${H.daily.temperature_2m_min[i]}`;
+            span.textContent = `${date.toLocaleDateString("ar", { weekday: "long" })}`;
+            Big.textContent = ` العظمى ${H.daily.temperature_2m_max[i]} `;
+            small.textContent = `الصغرى ${H.daily.temperature_2m_min[i]} `;
+            div.appendChild(span);
+            div.appendChild(Big);
+            div.appendChild(small);
             forecastContainer.appendChild(div);
         }
+
     } catch (err) {
         er();
         console.error('لا يوجد اتصال بالانترنت', err.message);
