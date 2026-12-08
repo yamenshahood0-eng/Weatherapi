@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تطبيق الطقس</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- الحاوية الرئيسية -->
+    <div class="container">
+
+        <!-- عنوان التطبيق -->
+        <header>
+            <h1>🌤️ حالة الطقس</h1>
+            <p>تعرف على حالة الطقس في مدينتك</p>
+        </header>
+
+        <!-- مربع البحث -->
+        <section class="search-box">
+
+            <input type="text" id="cityInput" placeholder="أدخل اسم المدينة">
+
+            <button id="searchBtn">بحث 🔍</button>
+
+        </section>
+
+        <!-- بطاقة معلومات الطقس -->
+        <section class="weather-card">
+
+            <h2 id="cityName">اسم المدينة</h2>
+
+            <div class="weather-icon">☀️</div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="weatherDescription">حالة الطقس</p>
+
+            <!-- تفاصيل الطقس -->
+            <div class="weather-details">
+
+                <div>
+                    <span>💧</span>
+                    <p>الرطوبة</p>
+                    <strong id="humidity">-- %</strong>
+                </div>
+
+                <div>
+                    <span>💨</span>
+                    <p>سرعة الرياح</p>
+                    <strong id="windSpeed">-- km/h</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        توقعات الأسبوع
+        <section class="forecast">
+
+            <h2>توقعات الأيام القادمة</h2>
+
+            <div class="forecast-container" id="forecastContainer">
+
+            </div>
+
+        </section>
+
+    </div>
+    <script src="api.js"></script>
+</body>
+
+</html>

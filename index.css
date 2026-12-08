@@ -1,0 +1,195 @@
+/* التنسيق العام */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* خلفية الصفحة */
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg,
+            #667eea,
+            #764ba2);
+
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    max-width: 750px;
+    width: 100%;
+    margin: 30px auto;
+    direction: rtl;
+}
+
+/* عنوان التطبيق */
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* مربع البحث */
+/* تنسيق زر البحث */
+.search-box button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    min-width: 110px;
+    transition: 0.3s;
+}
+
+/* عند مرور الماوس على الزر */
+.search-box button:hover {
+    background: linear-gradient(135deg, #764ba2, #4b2678);
+    transform: scale(1.05);
+}
+
+/* ضبط مربع البحث */
+.search-box {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+/* بطاقة معلومات الطقس */
+.weather-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: right;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.weather-card h2 {
+    font-size: 28px;
+    color: #333;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 50px;
+    color: #0984e3;
+}
+
+#weatherDescription {
+    color: #777;
+    margin: 10px;
+    font-size: 18px;
+}
+
+/* الرطوبة وسرعة الرياح */
+.weather-details {
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+    text-align: right;
+    margin-top: 25px;
+}
+
+.weather-details div {
+    text-align: center;
+    padding: 15px;
+}
+
+.weather-details div {
+    padding: 10px;
+}
+
+.weather-details span {
+    font-size: 30px;
+}
+
+.weather-details p {
+    color: #777;
+    margin: 8px;
+}
+
+.weather-details strong {
+    color: #0984e3;
+    font-size: 20px;
+}
+
+/* توقعات الأسبوع */
+.forecast {
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.forecast h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+#forecast-container div {
+    background: #f5f6ff;
+    border-radius: 14px;
+    padding: 12px 6px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #333;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+    transition: 0.3s;
+}
+
+#forecast-container div:hover {
+    transform: translateY(-4px);
+    background: #e8eaff;
+}
+
+/* تنسيق الهاتف */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .forecast-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+}
